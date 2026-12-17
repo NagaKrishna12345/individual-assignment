@@ -7,7 +7,7 @@ Comparative machine learning project. Project framing: **Clinical decision suppo
 - **Name:** Naga Krishna Pokala
 - **Student ID:** 25024433
 - **Module:** MLNN Individual Assignment, 2026A
-- **Repository:** `https://github.com/nagakrishnapokala/MLNN-diabetes-classification`
+
 
 ## Repository contents
 
@@ -15,11 +15,7 @@ Comparative machine learning project. Project framing: **Clinical decision suppo
 |------|-------------|
 | `25024433_Naga_Krishna_Pokala_chatgpt_code.ipynb` | Notebook developed through a ChatGPT session |
 | `25024433_Naga_Krishna_Pokala_claude.ipynb` | Notebook developed through a Claude session |
-| `data/MLNN_assignment_data_2026A.xlsx` | The dataset shared by both notebooks |
-| `report/report_25024433_Naga_Krishna_Pokala.docx` | Final written report (6 pages) |
-| `report/report_25024433_Naga_Krishna_Pokala.pdf` | PDF export of the report |
-| `requirements.txt` | Python dependencies |
-| `README.md` | This document |
+|
 
 ## Pipeline summary
 
